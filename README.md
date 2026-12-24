@@ -11,6 +11,7 @@ Listas para Android, sencillas y sin anuncios: la compra, la farmacia, el viaje�
   - «Farmacia, tiritas y crema solar»
   - «Nueva lista para el viaje con bañador y cargador»
 - **Una sección por lista**, con lo que queda y un anillo que se llena según vas marcando.
+- **La compra, por secciones del súper**: fruta y verdura, carne, lácteos, limpieza… Se agrupa sola según el nombre de cada cosa, y puedes quitarlo.
 - **A la izquierda se marca, a la derecha se borra** y, si tocas el nombre, lo cambias. Si te equivocas, «Deshacer».
 - **Sin repetir**: si algo ya estaba, te lo dice; si lo habías marcado como hecho, vuelve a quedar pendiente.
 - **También a mano**: escribe varias cosas separadas por comas.
